@@ -1,0 +1,216 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #c9ffdc;
+  color: #2f3e46;
+}
+
+header {
+  background-color: #50cf44;
+  padding: 15px 0;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+nav a {
+  color: #1b4332;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #40916c;
+}
+
+.container {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+  background: #f8fdf9;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #1b4332;
+}
+
+h2 {
+  color: #2d6a4f;
+  margin-top: 25px;
+}
+
+p, li {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.highlight {
+  color: #1b4332;
+  font-weight: bold;
+}
+
+.quote {
+  color: #e63946;
+  font-style: italic;
+  margin-left: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #a8dadc;
+  color: #1b4332;
+  margin-top: 40px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+ul li::before {
+  content: "+ ";
+  color: #40916c;
+  font-weight: bold;
+}
+
+/* Styles for #ourprocess gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.img-box {
+  position: relative;
+  display: inline-block;
+}
+
+.main-img {
+  width: 400px;
+  border-radius: 8px;
+}
+
+.corner-img {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  width: 100px;
+  border: 2px solid white;
+  border-radius: 8px;
+}
+
+/* Styles for #choosingus section */
+.choosing-us {
+  background-color: #f4fff4;
+  padding: 40px;
+  border-radius: 16px;
+  max-width: 1000px;
+  margin: 40px auto;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.tab-buttons, .sub-tab-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tab-btn, .sub-tab-btn {
+  background-color: #c8f3c8;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.tab-btn:hover, .sub-tab-btn:hover {
+  background-color: #a7e1a5;
+}
+
+.tab-btn.active, .sub-tab-btn.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.tab-content, .sub-tab-content {
+  display: none;
+}
+.tab-content.active, .sub-tab-content.active {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+.comparison-table {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+.comparison-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.comparison-table th, .comparison-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+.comparison-table th {
+  background-color: #e8ffe8;
+  font-weight: bold;
+}
+.comparison-table tr:nth-child(even) {
+  background-color: #f9fff9;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Styles for .haha-list (inside semi-solid tab) */
+.haha-list {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.haha-item {
+  margin-bottom: 20px;
+}
+
+.haha-item h4 {
+  color: #0a6b2c;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.haha-item ul {
+  margin-left: 20px;
+  list-style-type: none;
+}
+
+.haha-item ul li {
+  margin-bottom: 5px;
+  line-height: 1.5;
+}
